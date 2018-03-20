@@ -1,4 +1,3 @@
-# Team Proposal
 ## List your other team members below
 * Jasmine Pazer - jgp6980@rit.edu
 * Nathaniel Larrimore - nel5754@rit.edu
