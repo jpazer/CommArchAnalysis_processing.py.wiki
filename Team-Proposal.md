@@ -18,6 +18,7 @@ https://github.com/jdf/processing.py
 * https://github.com/kazimuth/processing-py-site
 * https://github.com/jdf/Processing.py-Bugs 
 * https://github.com/processing/processing 
+* https://forum.processing.org/two/categories/python
 ## List your upstream Mentors below:
 * Jonathan Feinberg: Main Creator of Project
   * https://github.com/jdf
