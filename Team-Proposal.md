@@ -8,9 +8,9 @@ processing.py
 ## 2-liner description of the project?
 processing.py is a Java library that allows you to write Processing scripts in Python that interact with all of the existing Processing libraries.
 ## What will each team member's role be?
-* Jasmine: Callaway Coefficient of Fail
-* Nathaniel: Git by a bus
-* Junwen: Other questions about the project
+* Jasmine: Callaway Fail Inspector 
+* Nathaniel: Git by a Bus Driver
+* Junwen: Sir Questionator 
 ## Source Code Repository URL?
 https://github.com/jdf/processing.py
 ### Extra Related Links:
