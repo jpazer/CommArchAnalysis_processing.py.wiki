@@ -56,7 +56,7 @@
 * The project is all back end to make it compatible with processing using python. The front end which is the processing IDE is developed by the creator of processing.
 
 ### What have been some of the major bugs/problems/issues that have arisen during development? Who is responsible for quality control and bug repair?
-* 
+* After looking through the open and closed issues on the [processing.py-bug](https://github.com/jdf/processing.py-bugs/issues) github,it seems that most of the issues are problems with using the processing.py or minor bugs. There does not seem to have any major bugs. When there is a bug, it is usually Jonathan Feinberg who responsed to the issue and suggest fixes.  
 
 ### How is the project's participation trending and why?
 * There is little to no project participation. The last change to the project was 4 months ago.
