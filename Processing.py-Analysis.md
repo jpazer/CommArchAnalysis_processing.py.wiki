@@ -50,7 +50,7 @@
 * The project is mainly developed by Jonathan Feinberg, who is still working on the project. All other  major contributors are no longer contributing to the project and have not made any commits in years. 
 
 ### Does the project have a BDFL, or Lead Developer? (BDFL == Benevolent Dictator for Life) If not, what is the structure of its leadership, and how is it chosen?
-*The lead developer is Jonathan Feinberg. There is no real leadership for the project. Anyone can send a pull request for a feature or bug fix and Jonathan Feinberg decides if he want to accept it or not.
+* The lead developer is Jonathan Feinberg. There is no real leadership for the project. Anyone can send a pull request for a feature or bug fix and Jonathan Feinberg decides if he want to accept it or not.
 
 ### Are the front and back end developers the same people? What is the proportion of each?
 * The project is all back end to make it compatible with processing using python. The front end which is the processing IDE is developed by the creator of processing.
