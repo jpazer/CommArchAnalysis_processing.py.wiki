@@ -22,18 +22,18 @@
 
 ### Who has commit access, or has had patches accepted? How many total?
 * Only Jonathan Feinberg has commit access for the project. Only about 20 people has had patches accepted. The top contributers are: 
-** 887  Jonathan Feinberg
-** 86  Miles Peyton
-** 79  James Gilles
-** 63  tildebyte
-** 51  Mashrin Srivastava
-** 51  Ralf Biedert
-** 46  Alexandre B A Villares
-** 27  Prabhjot Singh
-** 17  Surya Midatala
-** 15  James
-** 10  Luxapodular
-** 8  Luca Damasco
+* 887  Jonathan Feinberg
+* 86  Miles Peyton
+* 79  James Gilles
+* 63  tildebyte
+* 51  Mashrin Srivastava
+* 51  Ralf Biedert
+* 46  Alexandre B A Villares
+* 27  Prabhjot Singh
+* 17  Surya Midatala
+* 15  James
+* 10  Luxapodular
+* 8  Luca Damasco
 
 
 
