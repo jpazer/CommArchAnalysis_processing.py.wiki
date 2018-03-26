@@ -1,6 +1,9 @@
 **Source Code Repository** : https://github.com/jdf/processing.py
+
 **Documentation** : http://py.processing.org/tutorials/ , http://py.processing.org/reference/
+
 **Communication channels** : https://forum.processing.org/two/categories/python 
+
 **Project Website** : http://py.processing.org/ 
 
 ## Callaway Coefficient of Fail
